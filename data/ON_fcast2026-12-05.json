@@ -1,151 +1,160 @@
 [
   {
     "timepoint": "2026-08-29",
-    "pct25": 4.3173,
-    "med": 5.5314,
-    "pct75": 7.0042,
+    "pct25": 4.3136,
+    "med": 5.5198,
+    "pct75": 7.1982,
     "week": 1,
     "prev_season": 5,
     "hospital_admissions": 5
   },
   {
     "timepoint": "2026-09-05",
-    "pct25": 9.8145,
-    "med": 12.2021,
-    "pct75": 14.7365,
+    "pct25": 10.2955,
+    "med": 12.5753,
+    "pct75": 14.9544,
     "week": 2,
     "prev_season": 8,
     "hospital_admissions": 13
   },
   {
     "timepoint": "2026-09-12",
-    "pct25": 23.9105,
-    "med": 27.0289,
-    "pct75": 31.0761,
+    "pct25": 23.4054,
+    "med": 27.2438,
+    "pct75": 29.7443,
     "week": 3,
     "prev_season": 7,
     "hospital_admissions": 31
   },
   {
     "timepoint": "2026-09-19",
-    "pct25": 33.5761,
-    "med": 36.8259,
-    "pct75": 40.9866,
+    "pct25": 33.5905,
+    "med": 37.2032,
+    "pct75": 41.1732,
     "week": 4,
     "prev_season": 9,
     "hospital_admissions": 36
   },
   {
     "timepoint": "2026-09-26",
-    "pct25": 44.1707,
-    "med": 49.1655,
-    "pct75": 54.4304,
+    "pct25": 44.2841,
+    "med": 48.7141,
+    "pct75": 54.0249,
     "week": 5,
     "prev_season": 12,
     "hospital_admissions": 48
   },
   {
     "timepoint": "2026-10-03",
-    "pct25": 53.5181,
-    "med": 58.4904,
-    "pct75": 63.9608,
+    "pct25": 52.4701,
+    "med": 58.1372,
+    "pct75": 64.0693,
     "week": 6,
     "prev_season": 7,
     "hospital_admissions": 56
   },
   {
     "timepoint": "2026-10-10",
-    "pct25": 40.114,
-    "med": 45.2559,
-    "pct75": 50.1544,
+    "pct25": 40.7328,
+    "med": 44.7508,
+    "pct75": 50.1958,
     "week": 7,
     "prev_season": 7,
     "hospital_admissions": 42
   },
   {
     "timepoint": "2026-10-17",
-    "pct25": 64.1622,
-    "med": 69.4502,
-    "pct75": 75.2696,
+    "pct25": 62.2744,
+    "med": 68.0185,
+    "pct75": 74.1122,
     "week": 8,
     "prev_season": 12,
     "hospital_admissions": 77
   },
   {
     "timepoint": "2026-10-24",
-    "pct25": 82.0528,
-    "med": 88.6126,
-    "pct75": 96.2559,
+    "pct25": 80.7118,
+    "med": 86.6584,
+    "pct75": 92.9492,
     "week": 9,
     "prev_season": 17,
     "hospital_admissions": 88
   },
   {
     "timepoint": "2026-10-31",
-    "pct25": 130.3842,
-    "med": 140.3251,
-    "pct75": 150.4472,
+    "pct25": 128.4138,
+    "med": 138.5041,
+    "pct75": 148.9916,
     "week": 10,
     "prev_season": 16,
     "hospital_admissions": 141
   },
   {
     "timepoint": "2026-11-07",
-    "pct25": 146.7439,
-    "med": 156.262,
-    "pct75": 166.6016,
+    "pct25": 145.2876,
+    "med": 155.1888,
+    "pct75": 165.9696,
     "week": 11,
     "prev_season": 63,
     "hospital_admissions": 149
   },
   {
     "timepoint": "2026-11-14",
-    "pct25": 136.8196,
-    "med": 146.3712,
-    "pct75": 157.6524,
+    "pct25": 137.4463,
+    "med": 147.6534,
+    "pct75": 158.8828,
     "week": 12,
     "prev_season": 108,
-    "hospital_admissions": 139
+    "hospital_admissions": 140
   },
   {
     "timepoint": "2026-11-21",
-    "pct25": 130.5235,
-    "med": 149.585,
-    "pct75": 173.0898,
+    "pct25": 150.949,
+    "med": 161.3114,
+    "pct75": 172.4802,
     "week": 13,
     "prev_season": 209,
-    "hospital_admissions": 160
+    "hospital_admissions": 163
   },
   {
     "timepoint": "2026-11-28",
-    "pct25": 105.6897,
-    "med": 147.281,
-    "pct75": 200.9187,
+    "pct25": 160.4874,
+    "med": 194.4185,
+    "pct75": 233.0276,
     "week": 14,
-    "prev_season": 326
+    "prev_season": 326,
+    "hospital_admissions": 237
   },
   {
     "timepoint": "2026-12-05",
-    "pct25": 89.9746,
-    "med": 150.2017,
-    "pct75": 238.8917,
+    "pct25": 100.2059,
+    "med": 159.693,
+    "pct75": 251.3485,
     "week": 15,
     "prev_season": 607
   },
   {
     "timepoint": "2026-12-12",
-    "pct25": 78.1651,
-    "med": 155.4622,
-    "pct75": 281.4187,
+    "pct25": 87.2994,
+    "med": 171.3235,
+    "pct75": 309.4975,
     "week": 16,
     "prev_season": 1102
   },
   {
     "timepoint": "2026-12-19",
-    "pct25": 63.3299,
-    "med": 155.4346,
-    "pct75": 365.957,
+    "pct25": 68.2518,
+    "med": 166.6616,
+    "pct75": 397.0608,
     "week": 17,
     "prev_season": 1487
+  },
+  {
+    "timepoint": "2026-12-26",
+    "pct25": 55.5377,
+    "med": 160.9614,
+    "pct75": 450.5624,
+    "week": 18,
+    "prev_season": 1551
   }
 ]
